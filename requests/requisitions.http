@@ -1,0 +1,15 @@
+POST http://localhost:3333/courses
+//tá enviando o body dessa bomba em JSOn mas n pode ficar usando JSON nas aplicações nm
+{
+    "title" : "Curso de Fastify"
+}
+###
+GET http://localhost:3333/courses/cc6e6f31-f6c6-44c8-b409-c40ed45ed56c
+
+--------
+//ta att o "meu" avatar, da pra enviar por JSON se convertar o avatar pra um base64 -> algoritmo q transforma dado binario pra hexadecimal (string) MAS fica muito maior o arq avatar: base64
+//ao inves disso usa multipart, forma de trafegar dados entre o front-end e backend
+PATCH http://localhost:3333/me/avatar
+Content-Type: multipart/form-data
+
+

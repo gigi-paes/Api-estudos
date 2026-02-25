@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1765142487412,
+      "tag": "0000_thick_doctor_spectrum",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1765147100122,
+      "tag": "0001_safe_wendell_vaughn",
+      "breakpoints": true
+    }
+  ]
+}
